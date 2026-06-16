@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Babyyyy ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#0f0f1a;
+color:white;
+overflow-x:hidden;
+}
+
+section{
+min-height:100vh;
+padding:60px 20px;
+display:none;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+}
+
+.active{
+display:flex;
+}
+
+h1{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+h2{
+font-size:2rem;
+margin-bottom:20px;
+}
+
+p{
+max-width:800px;
+line-height:1.8;
+font-size:1.1rem;
+}
+
+button{
+padding:15px 30px;
+border:none;
+border-radius:40px;
+background:#ff4f8b;
+color:white;
+cursor:pointer;
+font-size:1rem;
+margin-top:20px;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+input{
+padding:15px;
+border-radius:10px;
+border:none;
+width:250px;
+margin:20px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+width:100%;
+max-width:1200px;
+}
+
+.gallery img{
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:20px;
+}
+
+.card{
+background:#1d1d30;
+padding:20px;
+border-radius:20px;
+}
+
+.letter{
+max-width:900px;
+text-align:left;
+line-height:2;
+font-size:1.1rem;
+}
+
+.final{
+background:linear-gradient(45deg,#ff4f8b,#ffb347);
+}
+
+.balloon{
+position:fixed;
+bottom:-100px;
+font-size:2rem;
+animation:float 10s linear infinite;
+}
+
+@keyframes float{
+from{
+transform:translateY(0);
+}
+to{
+transform:translateY(-120vh);
+}
+}
+
+#noBtn{
+position:relative;
+}
+
+.cake{
+font-size:120px;
+cursor:pointer;
+transition:.3s;
+}
+
+.cake:hover{
+transform:scale(1.1);
+}
+
+</style>
+</head>
+<body>
+
+<!-- PASSWORD -->
+
+<section id="login" class="active">
+<h1>❤️ A Secret For Babyyyy ❤️</h1>
+
+<p>Enter the magical password</p>
+
+<input type="password" id="pass">
+
+<button onclick="checkPassword()">
+Unlock ❤️
+</button>
+
+<p id="error"></p>
+</section>
+
+<!-- HERO -->
+
+<section id="hero">
+
+<h1>Happy 25th Birthday Babyyyy ❤️</h1>
+
+<p>
+Three months ago a simple snap became my
+favorite story.
+And today I celebrate the most beautiful
+chapter of it.
+</p>
+
+<button onclick="showPage('album')">
+Begin Our Story →
+</button>
+
+</section>
+
+<!-- ALBUM -->
+
+<section id="album">
+
+<h2>📸 Our Story</h2>
+
+<div class="gallery">
+
+<div class="card">
+<img src="garden.png">
+<h3>The Beginning Of Forever</h3>
+<p>
+Who knew a simple snap would become
+my favorite notification and safest place?
+</p>
+</div>
+
+<div class="card">
+<img src="pink.png">
+<h3>Your Smile</h3>
+<p>
+One smile from you and everything feels okay.
+</p>
+</div>
+
+<div class="card">
+<img src="beach.png">
+<h3>Sunsets & Celebrations</h3>
+<p>
+One of my favorite memories.
+</p>
+</div>
+
+<div class="card">
+<img src="hug.png">
+<h3>Home</h3>
+<p>
+Home stopped being a place the moment
+you became my person.
+</p>
+</div>
+
+<div class="card">
+<img src="balcony.png">
+<h3>Queen Treatment</h3>
+<p>
+Thank you for every call and every food order.
+</p>
+</div>
+
+<div class="card">
+<img src="heart.png">
+<h3>Us</h3>
+<p>
+Every fight. Every apology.
+Every moment together.
+</p>
+</div>
+
+<div class="card">
+<img src="party.png">
+<h3>25 Looks Beautiful On You</h3>
+<p>
+Today celebrates a beautiful soul.
+</p>
+</div>
+
+</div>
+
+<button onclick="showPage('cakePage')">
+Let's Cut The Cake 🎂
+</button>
+
+</section>
+
+<!-- CAKE -->
+
+<section id="cakePage">
+
+<h2>Let's Cut The Cake 🎂</h2>
+
+<div class="cake" onclick="cutCake()">
+🎂
+</div>
+
+<p id="cakeMsg"></p>
+
+</section>
+
+<!-- GIFT -->
+
+<section id="gift">
+
+<h2>🎁 Here's Your Gift</h2>
+
+<p>
+I know we are far away.
+
+But you never make me feel distant.
+
+You are there in every smile,
+every random thought,
+every late night conversation.
+
+You are my forever.
+
+Love Love ❤️
+</p>
+
+<button onclick="showPage('letter')">
+Read Your Birthday Letter
+</button>
+
+</section>
+
+<!-- LETTER -->
+
+<section id="letter">
+
+<h2>📜 Longest Birthday Wish Ever</h2>
+
+<div class="letter">
+
+<p>
+
+To My Babyyyy,
+
+Happy 25th Birthday ❤️
+
+Twenty-five years ago the world received
+someone extraordinary.
+
+And somehow life brought him to me
+at exactly the right time.
+
+Three months.
+
+That's all it took.
+
+Three months for a stranger to become comfort.
+
+Three months for conversations
+to become memories.
+
+Three months for you to become
+my favorite person.
+
+Thank you for every video call.
+
+Every random conversation.
+
+Every crazy talk.
+
+Every serious discussion.
+
+Thank you for understanding me.
+
+Thank you for motivating me.
+
+Thank you for always saying:
+
+"I am here by your side."
+
+Those words mean more than you know.
+
+Thank you for checking on me.
+
+Ordering food.
+
+Staying awake.
+
+Being patient.
+
+Being loving.
+
+Being my peace.
+
+You treat me like a queen.
+
+Today as you turn twenty-five,
+
+I wish for your happiness.
+
+Your success.
+
+Your health.
+
+Your dreams.
+
+And before this letter ends...
+
+I want you to know something.
+
+I love you.
+
+Madly.
+
+Deeply.
+
+Unconditionally.
+
+Happy Birthday Babyyyy.
+
+Forever Yours,
+
+Love ❤️
+
+</p>
+
+</div>
+
+<button onclick="showPage('quiz')">
+Play A Quick Game 🎯
+</button>
+
+</section>
+
+<!-- QUIZ -->
+
+<section id="quiz">
+
+<h2>Do You Want Your Gift? 🎁</h2>
+
+<button onclick="showPage('proposal')">
+YES
+</button>
+
+<button id="noBtn">
+NO
+</button>
+
+</section>
+
+<!-- PROPOSAL -->
+
+<section id="proposal">
+
+<h1>💌</h1>
+
+<p class="letter">
+
+Dear Babyyyy,
+
+If life gave me infinite chances,
+
+I would still choose you.
+
+In every universe.
+
+In every lifetime.
+
+In every version of our story.
+
+Because loving you feels less like a choice
+and more like coming home.
+
+Will you continue choosing me?
+
+On good days.
+
+Bad days.
+
+Crazy days.
+
+Ordinary days.
+
+Will you let me annoy you forever?
+
+Will you let me love you forever?
+
+Because if forever exists anywhere,
+
+I want mine with you.
+
+❤️
+
+Will you be my forever?
+
+</p>
+
+<button onclick="showPage('finalPage')">
+YES FOREVER ❤️
+</button>
+
+</section>
+
+<!-- FINAL -->
+
+<section id="finalPage" class="final">
+
+<h1>🎉 HAPPY 25TH BIRTHDAY 🎉</h1>
+
+<h2>Babyyyy ❤️</h2>
+
+<p>
+Thank you for being my favorite person.
+
+I love you.
+
+Today.
+
+Tomorrow.
+
+Always.
+</p>
+
+</section>
+
+<script>
+
+function checkPassword(){
+
+let pass=document.getElementById("pass").value;
+
+if(pass==="1720!"){
+showPage("hero");
+}else{
+document.getElementById("error").innerHTML=
+"Wrong password Babyyyy ❤️";
+}
+}
+
+function showPage(id){
+
+document.querySelectorAll("section")
+.forEach(sec=>sec.classList.remove("active"));
+
+document.getElementById(id)
+.classList.add("active");
+
+if(id==="finalPage"){
+createBalloons();
+}
+}
+
+function cutCake(){
+
+document.getElementById("cakeMsg").innerHTML=
+"🎉 HAPPY BIRTHDAY BABYYYY 🎉";
+
+setTimeout(()=>{
+showPage("gift");
+},2500);
+}
+
+const noBtn=document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover",()=>{
+
+let x=Math.random()*300-150;
+let y=Math.random()*300-150;
+
+noBtn.style.transform=
+`translate(${x}px,${y}px)`;
+
+});
+
+function createBalloons(){
+
+for(let i=0;i<40;i++){
+
+let balloon=document.createElement("div");
+
+balloon.innerHTML="🎈";
+
+balloon.classList.add("balloon");
+
+balloon.style.left=Math.random()*100+"%";
+balloon.style.animationDuration=
+(5+Math.random()*10)+"s";
+
+document.body.appendChild(balloon);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
